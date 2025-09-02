@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\konyang\\Desktop\\Algo\\Algorythm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56C0FE4A-8448-4BB1-B61C-D10CC3C95B98}|..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\A005_SortWithGraph.csproj|c:\\users\\konyang\\downloads\\sortwithgraph\\sortwithgraph\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC9FE63-ADC8-4F36-BF67-F5BC23699E38}|..\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C0FE4A-8448-4BB1-B61C-D10CC3C95B98}|..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\A005_SortWithGraph.csproj|c:\\users\\konyang\\downloads\\sortwithgraph\\sortwithgraph\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E3ED74-9F1D-47C2-9A19-AE03B0592929}|..\\Algo005_Sorting\\Algo005_Sorting.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo005_Sorting\\Algo005_Sorting.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5CDD74D-EDB2-4745-939D-170BD0F6A770}|..\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADBB009-09D1-4D0F-B2C1-B9E39CE52CBC}|..\\Algo003_Fibonacci\\Algo003_Fibonacci.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B79D91-5C08-416C-9A9B-4FE8B2B0AD42}|..\\Algo002_Factorial\\Algo002_Factorial.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo002_Factorial\\Algo002_Factorial.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D75E76E5-CE99-47D1-9883-217A9D24AF9A}|..\\Algo004_Hanoi\\Algo004_Hanoi.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo004_Hanoi\\Algo004_Hanoi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE42171A-8C2C-4D29-AFDA-17DF8FFB1FE9}|Algorythm.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algorythm\\Algo001_Euclid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AE42171A-8C2C-4D29-AFDA-17DF8FFB1FE9}|Algorythm.vcxproj|solutionrelative:Algo001_Euclid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\konyang\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\konyang\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-02T00:11:35.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\konyang\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\konyang\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAuwLcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T02:25:55.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Algo005_1_Bubble_and_QuickSort_Simple.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp",
+              "RelativeDocumentMoniker": "..\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp",
+              "RelativeToolTip": "..\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-01T03:35:05.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Algo005_Sorting.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_Sorting\\Algo005_Sorting.cpp",
+              "RelativeDocumentMoniker": "..\\Algo005_Sorting\\Algo005_Sorting.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_Sorting\\Algo005_Sorting.cpp",
+              "RelativeToolTip": "..\\Algo005_Sorting\\Algo005_Sorting.cpp",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-01T02:41:41.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Algo005_0_Bubble_and_QuickSort.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp",
+              "RelativeDocumentMoniker": "..\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp",
+              "RelativeToolTip": "..\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAswIkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-01T02:45:05.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Algo003_Fibonacci.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp",
+              "RelativeDocumentMoniker": "..\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp",
+              "RelativeToolTip": "..\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-26T01:07:10.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Algo002_Factorial.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo002_Factorial\\Algo002_Factorial.cpp",
+              "RelativeDocumentMoniker": "..\\Algo002_Factorial\\Algo002_Factorial.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo002_Factorial\\Algo002_Factorial.cpp",
+              "RelativeToolTip": "..\\Algo002_Factorial\\Algo002_Factorial.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-26T00:28:18.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Algo004_Hanoi.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo004_Hanoi\\Algo004_Hanoi.cpp",
+              "RelativeDocumentMoniker": "..\\Algo004_Hanoi\\Algo004_Hanoi.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo004_Hanoi\\Algo004_Hanoi.cpp",
+              "RelativeToolTip": "..\\Algo004_Hanoi\\Algo004_Hanoi.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-26T01:29:24.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Algo001_Euclid.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algorythm\\Algo001_Euclid.cpp",
+              "RelativeDocumentMoniker": "Algo001_Euclid.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algorythm\\Algo001_Euclid.cpp",
+              "RelativeToolTip": "Algo001_Euclid.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-26T00:22:40.373Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

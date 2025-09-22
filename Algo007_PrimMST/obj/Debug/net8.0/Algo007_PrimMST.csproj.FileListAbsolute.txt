@@ -1,0 +1,15 @@
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\bin\Debug\net8.0\Algo007_PrimMST.exe
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\bin\Debug\net8.0\Algo007_PrimMST.deps.json
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\bin\Debug\net8.0\Algo007_PrimMST.runtimeconfig.json
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\bin\Debug\net8.0\Algo007_PrimMST.dll
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\bin\Debug\net8.0\Algo007_PrimMST.pdb
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.AssemblyInfoInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.AssemblyInfo.cs
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.csproj.CoreCompileInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.sourcelink.json
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.dll
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\refint\Algo007_PrimMST.dll
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.pdb
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\Algo007_PrimMST.genruntimeconfig.cache
+C:\Users\konyang\Desktop\Algo\Algo007_PrimMST\obj\Debug\net8.0\ref\Algo007_PrimMST.dll

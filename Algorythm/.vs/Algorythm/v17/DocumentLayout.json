@@ -3,6 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\konyang\\Desktop\\Algo\\Algorythm\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C7F46CD2-FF6E-4B87-9A3A-3A9AEACA9798}|..\\Algo007_PrimMST\\Algo007_PrimMST.csproj|c:\\users\\konyang\\desktop\\algo\\algo007_primmst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F46CD2-FF6E-4B87-9A3A-3A9AEACA9798}|..\\Algo007_PrimMST\\Algo007_PrimMST.csproj|c:\\users\\konyang\\desktop\\algo\\algo007_primmst\\graph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F46CD2-FF6E-4B87-9A3A-3A9AEACA9798}|..\\Algo007_PrimMST\\Algo007_PrimMST.csproj|c:\\users\\konyang\\desktop\\algo\\algo007_primmst\\graph2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F46CD2-FF6E-4B87-9A3A-3A9AEACA9798}|..\\Algo007_PrimMST\\Algo007_PrimMST.csproj|c:\\users\\konyang\\desktop\\algo\\algo007_primmst\\graph1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Algo007_PrimMST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F757210-0030-48A8-A630-12368178EFCC}|..\\..\\ClosestPair\\05_CloestPair\\05_CloestPair.csproj|c:\\users\\konyang\\desktop\\closestpair\\05_cloestpair\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F3E3ED74-9F1D-47C2-9A19-AE03B0592929}|..\\Algo005_Sorting\\Algo005_Sorting.vcxproj|C:\\Users\\konyang\\Desktop\\Algo\\Algo005_Sorting\\Algo005_Sorting.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
@@ -47,7 +65,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -79,7 +97,82 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "graph2.txt",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\graph2.txt",
+              "RelativeDocumentMoniker": "..\\Algo007_PrimMST\\graph2.txt",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\graph2.txt",
+              "RelativeToolTip": "..\\Algo007_PrimMST\\graph2.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-22T02:38:06.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Graph.cs",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Graph.cs",
+              "RelativeDocumentMoniker": "..\\Algo007_PrimMST\\Graph.cs",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Graph.cs",
+              "RelativeToolTip": "..\\Algo007_PrimMST\\Graph.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwFUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T01:27:30.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "graph1.txt",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\graph1.txt",
+              "RelativeDocumentMoniker": "..\\Algo007_PrimMST\\graph1.txt",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\graph1.txt",
+              "RelativeToolTip": "..\\Algo007_PrimMST\\graph1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-16T01:19:45.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Algo007_PrimMST\\Program.cs",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Program.cs",
+              "RelativeToolTip": "..\\Algo007_PrimMST\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T01:16:55.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Algo007_PrimMST.cpp",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Algo007_PrimMST.cpp",
+              "RelativeDocumentMoniker": "..\\Algo007_PrimMST\\Algo007_PrimMST.cpp",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo007_PrimMST\\Algo007_PrimMST.cpp",
+              "RelativeToolTip": "..\\Algo007_PrimMST\\Algo007_PrimMST.cpp",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-16T01:13:45.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\ClosestPair\\05_CloestPair\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\ClosestPair\\05_CloestPair\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\konyang\\Desktop\\ClosestPair\\05_CloestPair\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\ClosestPair\\05_CloestPair\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAAwBABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:03:04.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Algo005_2_QuickSort.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_2_QuickSort\\Algo005_2_QuickSort.cpp",
               "RelativeDocumentMoniker": "..\\Algo005_2_QuickSort\\Algo005_2_QuickSort.cpp",
@@ -91,7 +184,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "Algo006_DotLength_DivideAndConq.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo006_DotLength_DivideAndConq\\Algo006_DotLength_DivideAndConq.cpp",
               "RelativeDocumentMoniker": "..\\Algo006_DotLength_DivideAndConq\\Algo006_DotLength_DivideAndConq.cpp",
@@ -103,7 +196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\konyang\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml",
@@ -114,7 +207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\konyang\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\SortWithGraph\\SortWithGraph\\MainWindow.xaml.cs",
@@ -126,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "Algo005_1_Bubble_and_QuickSort_Simple.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp",
               "RelativeDocumentMoniker": "..\\Algo005_1_Bubble_and_QuickSort_Simple\\Algo005_1_Bubble_and_QuickSort_Simple.cpp",
@@ -138,20 +231,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Algo005_Sorting.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_Sorting\\Algo005_Sorting.cpp",
               "RelativeDocumentMoniker": "..\\Algo005_Sorting\\Algo005_Sorting.cpp",
               "ToolTip": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_Sorting\\Algo005_Sorting.cpp",
               "RelativeToolTip": "..\\Algo005_Sorting\\Algo005_Sorting.cpp",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFkAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-01T02:41:41.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T02:41:41.654Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Algo005_0_Bubble_and_QuickSort.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp",
               "RelativeDocumentMoniker": "..\\Algo005_0_Bubble_and_QuickSort\\Algo005_0_Bubble_and_QuickSort.cpp",
@@ -163,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "Algo006_DotLengthBruteForce.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo006_DotLengthBruteForce\\Algo006_DotLengthBruteForce.cpp",
               "RelativeDocumentMoniker": "..\\Algo006_DotLengthBruteForce\\Algo006_DotLengthBruteForce.cpp",
@@ -175,7 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Algo003_Fibonacci.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp",
               "RelativeDocumentMoniker": "..\\Algo003_Fibonacci\\Algo003_Fibonacci.cpp",
@@ -187,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "Algo002_Factorial.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo002_Factorial\\Algo002_Factorial.cpp",
               "RelativeDocumentMoniker": "..\\Algo002_Factorial\\Algo002_Factorial.cpp",
@@ -199,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "Algo004_Hanoi.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algo004_Hanoi\\Algo004_Hanoi.cpp",
               "RelativeDocumentMoniker": "..\\Algo004_Hanoi\\Algo004_Hanoi.cpp",
@@ -211,7 +303,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "Algo001_Euclid.cpp",
               "DocumentMoniker": "C:\\Users\\konyang\\Desktop\\Algo\\Algorythm\\Algo001_Euclid.cpp",
               "RelativeDocumentMoniker": "Algo001_Euclid.cpp",

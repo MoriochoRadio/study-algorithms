@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Algo007_PrimMST")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7394aa6551438ad9b65ca951120754a50f06a0f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd3187d22c6c256ac496e78b48fce6871508401f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Algo007_PrimMST")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Algo007_PrimMST")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

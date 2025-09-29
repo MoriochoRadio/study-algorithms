@@ -1,0 +1,15 @@
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\bin\Debug\net8.0\Algo008_Dijkstra.exe
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\bin\Debug\net8.0\Algo008_Dijkstra.deps.json
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\bin\Debug\net8.0\Algo008_Dijkstra.runtimeconfig.json
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\bin\Debug\net8.0\Algo008_Dijkstra.dll
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\bin\Debug\net8.0\Algo008_Dijkstra.pdb
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.AssemblyInfoInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.AssemblyInfo.cs
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.csproj.CoreCompileInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.sourcelink.json
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.dll
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\refint\Algo008_Dijkstra.dll
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.pdb
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\Algo008_Dijkstra.genruntimeconfig.cache
+C:\Users\konyang\Desktop\Algo\Algo008_Dijkstra\obj\Debug\net8.0\ref\Algo008_Dijkstra.dll

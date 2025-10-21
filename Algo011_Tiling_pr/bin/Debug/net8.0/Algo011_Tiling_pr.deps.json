@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Algo011_Tiling_pr/1.0.0": {
+        "runtime": {
+          "Algo011_Tiling_pr.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Algo011_Tiling_pr/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

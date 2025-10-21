@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Algo008_Dijkstra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad1a60d3f2b448be59a427f3fdb1e001d5ee16e4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fed61859cb08da072c078a68a2160c6e4d8daca")]
 [assembly: System.Reflection.AssemblyProductAttribute("Algo008_Dijkstra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Algo008_Dijkstra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

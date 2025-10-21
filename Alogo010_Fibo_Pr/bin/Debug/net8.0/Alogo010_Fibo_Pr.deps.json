@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Alogo010_Fibo_Pr/1.0.0": {
+        "runtime": {
+          "Alogo010_Fibo_Pr.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Alogo010_Fibo_Pr/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

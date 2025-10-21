@@ -29,7 +29,7 @@ struct Compare {
     bool operator()(Node* a, Node* b) {
         // a->freq 는 "a가 가리키는 노드의 freq 값"을 의미
         // ->는 포인터를 통해 구조체의 멤버에 접근하는 문법
-        return a->freq > b->freq;  // 빈도수가 작을수록 우선순위가 높음/ true또는 fasle 반환
+        return a->freq > b->freq;  // 빈도수가 작을수록 우선순위가 높음 / true또는 fasle 반환해줌
     }
 };
 
@@ -138,7 +138,7 @@ Node* buildHuffmanTree(string text) {
         cout << "새 노드 빈도수 " << parent->freq << endl;
 
         // 7단계: 새 노드를 큐에 삽입
-        pq.push(parent); //c++의 우선순위큐가 알아서 정렬해줌
+        pq.push(parent); // C++의 우선순위큐가 알아서 정렬해줌
     }
 
     // 8단계: 큐에 남은 마지막 노드가 허프만 트리의 루트
@@ -204,18 +204,24 @@ int main() {
     map<char, string> huffmanCode;
     makeHuffmanCode(root, "", huffmanCode);  // 빈 문자열부터 시작해서 코드 생성
 
+    //가사를 허프만 코드로 변환하여 출력 
+    cout << "\n=== 5단계: 가사를 허프만 코드로 변환 ===" << endl;
+    string encodedText = "";  // 인코딩된 텍스트를 저장할 변수
+
+    // 원본 텍스트의 각 문자를 허프만 코드로 변환
+    for (int i = 0; i < text.length(); i++) {
+        encodedText += huffmanCode[text[i]];  // 각 문자를 허프만 코드로 변환하여 추가
+    }
+
+    cout << "인코딩된 텍스트:" << endl;
+    cout << encodedText << endl;
+    cout << "전체 인코딩 길이: " << encodedText.length() << " 비트" << endl;
+
     // 압축 결과 계산
     cout << "\n=== 압축 결과 ===" << endl;
     // 원본 크기: 각 문자를 8비트(1바이트)로 표현한다고 가정
     int originalBits = text.length() * 8;
-    int compressedBits = 0;  // 압축된 크기
-
-    // 모든 문자에 대해 허프만 코드 길이를 합산
-    for (int i = 0; i < text.length(); i++) {
-        // huffmanCode[text[i]]: 해당 문자의 허프만 코드 (예: "101")
-        // .length(): 해당 코드의 비트 수 (예: 3)
-        compressedBits += huffmanCode[text[i]].length();
-    }
+    int compressedBits = encodedText.length();  // 인코딩된 텍스트의 길이
 
     cout << "원본 크기: " << originalBits << " 비트" << endl;
     cout << "압축 크기: " << compressedBits << " 비트" << endl;

@@ -1,0 +1,15 @@
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\bin\Debug\net8.0\Algo011_Tiling_pr.exe
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\bin\Debug\net8.0\Algo011_Tiling_pr.deps.json
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\bin\Debug\net8.0\Algo011_Tiling_pr.runtimeconfig.json
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\bin\Debug\net8.0\Algo011_Tiling_pr.dll
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\bin\Debug\net8.0\Algo011_Tiling_pr.pdb
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.AssemblyInfoInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.AssemblyInfo.cs
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.csproj.CoreCompileInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.sourcelink.json
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.dll
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\refint\Algo011_Tiling_pr.dll
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.pdb
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\Algo011_Tiling_pr.genruntimeconfig.cache
+C:\Users\konyang\Desktop\Algo\Algo011_Tiling_pr\obj\Debug\net8.0\ref\Algo011_Tiling_pr.dll

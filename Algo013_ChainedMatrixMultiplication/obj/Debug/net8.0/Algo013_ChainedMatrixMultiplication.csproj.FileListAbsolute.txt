@@ -1,0 +1,15 @@
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\bin\Debug\net8.0\Algo013_ChainedMatrixMultiplication.exe
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\bin\Debug\net8.0\Algo013_ChainedMatrixMultiplication.deps.json
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\bin\Debug\net8.0\Algo013_ChainedMatrixMultiplication.runtimeconfig.json
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\bin\Debug\net8.0\Algo013_ChainedMatrixMultiplication.dll
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\bin\Debug\net8.0\Algo013_ChainedMatrixMultiplication.pdb
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.AssemblyInfoInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.AssemblyInfo.cs
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.csproj.CoreCompileInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.sourcelink.json
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.dll
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\refint\Algo013_ChainedMatrixMultiplication.dll
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.pdb
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\Algo013_ChainedMatrixMultiplication.genruntimeconfig.cache
+C:\Users\konyang\Desktop\Algo\Algo013_ChainedMatrixMultiplication\obj\Debug\net8.0\ref\Algo013_ChainedMatrixMultiplication.dll

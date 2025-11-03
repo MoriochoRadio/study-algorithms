@@ -1,0 +1,15 @@
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\bin\Debug\net8.0\Algo010_Fibo_Pr.exe
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\bin\Debug\net8.0\Algo010_Fibo_Pr.deps.json
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\bin\Debug\net8.0\Algo010_Fibo_Pr.runtimeconfig.json
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\bin\Debug\net8.0\Algo010_Fibo_Pr.dll
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\bin\Debug\net8.0\Algo010_Fibo_Pr.pdb
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.AssemblyInfoInputs.cache
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.AssemblyInfo.cs
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.csproj.CoreCompileInputs.cache
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.sourcelink.json
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.dll
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\refint\Algo010_Fibo_Pr.dll
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.pdb
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\Algo010_Fibo_Pr.genruntimeconfig.cache
+C:\Users\konyang\Desktop\Algo\Alogo010_Fibo_Pr\obj\Debug\net8.0\ref\Algo010_Fibo_Pr.dll

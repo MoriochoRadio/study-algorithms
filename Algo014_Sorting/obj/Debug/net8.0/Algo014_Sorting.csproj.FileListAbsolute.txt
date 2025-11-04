@@ -1,0 +1,15 @@
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\bin\Debug\net8.0\Algo014_Sorting.exe
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\bin\Debug\net8.0\Algo014_Sorting.deps.json
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\bin\Debug\net8.0\Algo014_Sorting.runtimeconfig.json
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\bin\Debug\net8.0\Algo014_Sorting.dll
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\bin\Debug\net8.0\Algo014_Sorting.pdb
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.AssemblyInfoInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.AssemblyInfo.cs
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.csproj.CoreCompileInputs.cache
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.sourcelink.json
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.dll
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\refint\Algo014_Sorting.dll
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.pdb
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\Algo014_Sorting.genruntimeconfig.cache
+C:\Users\konyang\Desktop\Algo\Algo014_Sorting\obj\Debug\net8.0\ref\Algo014_Sorting.dll

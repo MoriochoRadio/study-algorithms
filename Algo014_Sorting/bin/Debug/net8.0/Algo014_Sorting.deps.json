@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Algo014_Sorting/1.0.0": {
+        "runtime": {
+          "Algo014_Sorting.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Algo014_Sorting/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Algo013_ChainedMatrixMultiplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d81dbd74d8901449dd71bc68077bfe6b8f715b7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bd4e08b66b75c96b8f585936bd56ef536cb7dee")]
 [assembly: System.Reflection.AssemblyProductAttribute("Algo013_ChainedMatrixMultiplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Algo013_ChainedMatrixMultiplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

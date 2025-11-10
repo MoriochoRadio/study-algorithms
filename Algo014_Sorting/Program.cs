@@ -13,24 +13,102 @@ namespace MyApp
             RandomInit();
             PrintArray();
 
-            Console.WriteLine("\nArray.Sort() 수행 후");
-            Array.Sort(a);
-            PrintArray();
+            //Console.WriteLine("\nArray.Sort() 수행 후");
+            //Array.Sort(a);
+            //PrintArray();
 
-            Console.WriteLine("\nBubble정렬 수행 후");
-            RandomInit();
-            BubbleSort();
-            PrintArray();
+            //Console.WriteLine("\nBubble정렬 수행 후");
+            //RandomInit();
+            //BubbleSort();
+            //PrintArray();
 
-            Console.WriteLine("\nSelection정렬 수행 후");
-            RandomInit();
-            SelectionSort();
-            PrintArray();
+            //Console.WriteLine("\nSelection정렬 수행 후");
+            //RandomInit();
+            //SelectionSort();
+            //PrintArray();
 
-            Console.WriteLine("\nInsertion정렬 수행 후");
+            //Console.WriteLine("\nInsertion정렬 수행 후");
+            //RandomInit();
+            //InsertionSort();
+            //PrintArray();
+
+            //Console.WriteLine("\nShell정렬 수행 후");
+            //RandomInit();
+            //ShellSort();
+            //Console.WriteLine();
+            //PrintArray();
+
+            Console.WriteLine("\nHeap정렬 수행 후");
             RandomInit();
-            InsertionSort();
+            HeapSort();
+            Console.WriteLine();
             PrintArray();
+        }
+
+        private static void HeapSort()
+        {
+            for(int i = N/2-1; i>=0; i--)
+            {
+                DownHeap(a, N, i);
+            }
+            PrintArray();
+        }
+
+        private static void DownHeap(int[] a, int n, int i)
+        {
+            int largest = i;
+            int left = 2 * i + 1;
+            int right = 2 * i + 2;
+
+            if (left < n && a[left] > a[largest])
+            {
+                largest = left;
+            }
+            if (right < n && a[right] > a[largest])
+            {
+                largest = right;
+            }
+            
+            if(largest != i)
+            {
+                int temp = a[i];
+                a[i] = a[largest];
+                a[largest] = temp;
+                DownHeap(a, n, largest);
+            }
+
+        }
+
+        private static void ShellSort()
+        {
+            int[] h = { 1, 4, 10, 23, 57, 132, 301, 701, 1750 };//간격 배열
+            int index = 0;
+
+            while (h[index] < N / 2)
+                index++;
+
+            int gap = h[--index];//--해준 이유는 while문을 빠져나올 때 index가 하나 더 증가했기 때문
+
+            while (gap > 0)
+            {
+                Console.WriteLine("gap = {0}", gap);
+
+                for(int i = gap; i < N; i++)//i는 정렬 대상 인덱스
+                {
+                    int current = a[i];//정렬 대상 값
+                    int j = i;
+                    while(j>=gap && a[j - gap] > current)//gap 간격으로 떨어진 왼쪽 값이 정렬 대상 값보다 크면
+                    {
+                        a[j] = a[j - gap];//왼쪽 값을 오른쪽으로 이동
+                        j -= gap;//왼쪽 인덱스 gap만큼 감소
+                    }
+                    a[j] = current;//정렬 대상 값을 삽입
+                }
+                PrintArray();
+                if(index == 0)
+                    break;
+                gap = h[--index];//다음 간격으로 변경
+            }
         }
 
         private static void InsertionSort() //키값은 그대로 두고 왼쪽 값을 키값과 비교해서 키값보다 크면 오른쪽으로 이동하고 키값을 삽입하는 방식

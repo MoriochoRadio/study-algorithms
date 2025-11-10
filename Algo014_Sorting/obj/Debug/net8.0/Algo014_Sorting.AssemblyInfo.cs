@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Algo014_Sorting")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c6b7e3ab5e416780143f56490b87fec4c10eb82")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7bec49f5637be93683278a478da4a4b2ca647d1c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Algo014_Sorting")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Algo014_Sorting")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

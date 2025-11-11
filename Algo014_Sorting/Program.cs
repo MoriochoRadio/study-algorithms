@@ -51,7 +51,16 @@ namespace MyApp
             {
                 DownHeap(a, N, i);
             }
-            PrintArray();
+
+            for(int i = N - 1; i > 0; i--)
+            {
+                int temp = a[0];
+                a[0] = a[i];
+                a[i] = temp;
+                DownHeap(a, i, 0);
+            }
+
+            
         }
 
         private static void DownHeap(int[] a, int n, int i)
